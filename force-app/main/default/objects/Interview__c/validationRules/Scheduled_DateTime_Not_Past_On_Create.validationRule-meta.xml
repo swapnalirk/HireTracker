@@ -1,0 +1,13 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<ValidationRule xmlns="http://soap.sforce.com/2006/04/metadata">
+    <fullName>Scheduled_DateTime_Not_Past_On_Create</fullName>
+    <active>true</active>
+    <description>Warns if a new Interview record is created with a Scheduled DateTime already in the past.</description>
+    <errorConditionFormula>AND(
+  ISNEW(),
+  NOT(ISBLANK(Scheduled_DateTime__c)),
+  Scheduled_DateTime__c &lt; NOW()
+)</errorConditionFormula>
+    <errorDisplayField>Scheduled_DateTime__c</errorDisplayField>
+    <errorMessage>Scheduled Date/Time is in the past. Please verify the interview date and time.</errorMessage>
+</ValidationRule>

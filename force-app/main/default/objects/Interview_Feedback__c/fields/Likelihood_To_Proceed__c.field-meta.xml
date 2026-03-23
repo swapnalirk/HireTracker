@@ -1,0 +1,34 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<CustomField xmlns="http://soap.sforce.com/2006/04/metadata">
+    <fullName>Likelihood_To_Proceed__c</fullName>
+    <externalId>false</externalId>
+    <label>Likelihood to Proceed</label>
+    <required>false</required>
+    <trackTrending>false</trackTrending>
+    <type>Picklist</type>
+    <valueSet>
+        <valueSetDefinition>
+            <sorted>false</sorted>
+            <value>
+                <fullName>Very Likely</fullName>
+                <default>false</default>
+                <label>Very Likely</label>
+            </value>
+            <value>
+                <fullName>Likely</fullName>
+                <default>false</default>
+                <label>Likely</label>
+            </value>
+            <value>
+                <fullName>Uncertain</fullName>
+                <default>false</default>
+                <label>Uncertain</label>
+            </value>
+            <value>
+                <fullName>Unlikely</fullName>
+                <default>false</default>
+                <label>Unlikely</label>
+            </value>
+        </valueSetDefinition>
+    </valueSet>
+</CustomField>

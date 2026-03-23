@@ -1,0 +1,13 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<ValidationRule xmlns="http://soap.sforce.com/2006/04/metadata">
+    <fullName>No_Edit_On_Terminal_Stage</fullName>
+    <active>true</active>
+    <description>Prevents any field edits on records that have reached a terminal stage (Accepted, Rejected, Withdrawn, Ghosted). Users must contact an admin to reopen.</description>
+    <errorConditionFormula>AND(
+  NOT(ISNEW()),
+  ISPICKVAL(PRIORVALUE(Stage__c), &quot;Accepted&quot;),
+  NOT(ISCHANGED(Stage__c))
+)</errorConditionFormula>
+    <errorDisplayField>Stage__c</errorDisplayField>
+    <errorMessage>This application is Accepted and cannot be edited. Contact your administrator if you need to make changes.</errorMessage>
+</ValidationRule>

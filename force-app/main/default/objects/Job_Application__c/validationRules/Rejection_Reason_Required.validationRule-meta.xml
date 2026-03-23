@@ -1,0 +1,12 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<ValidationRule xmlns="http://soap.sforce.com/2006/04/metadata">
+    <fullName>Rejection_Reason_Required</fullName>
+    <active>true</active>
+    <description>Requires a Rejection Reason to be selected whenever the Stage is set to Rejected. Ensures clean analytics on why applications were lost.</description>
+    <errorConditionFormula>AND(
+  ISPICKVAL(Stage__c, &quot;Rejected&quot;),
+  ISBLANK(TEXT(Rejection_Reason__c))
+)</errorConditionFormula>
+    <errorDisplayField>Rejection_Reason__c</errorDisplayField>
+    <errorMessage>Please select a Rejection Reason before marking this application as Rejected.</errorMessage>
+</ValidationRule>

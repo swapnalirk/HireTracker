@@ -1,0 +1,12 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<ValidationRule xmlns="http://soap.sforce.com/2006/04/metadata">
+    <fullName>Offer_Details_Required_On_Accept</fullName>
+    <active>true</active>
+    <description>Requires Offer Details to be filled in when marking an application as Accepted. Ensures compensation data is captured for analytics.</description>
+    <errorConditionFormula>AND(
+  ISPICKVAL(Stage__c, &quot;Accepted&quot;),
+  ISBLANK(Offer_Details__c)
+)</errorConditionFormula>
+    <errorDisplayField>Offer_Details__c</errorDisplayField>
+    <errorMessage>Please enter Offer Details before marking this application as Accepted.</errorMessage>
+</ValidationRule>

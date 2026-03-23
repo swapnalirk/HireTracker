@@ -1,0 +1,15 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<CustomField xmlns="http://soap.sforce.com/2006/04/metadata">
+    <fullName>Total_Applications__c</fullName>
+    <defaultValue>0</defaultValue>
+    <description>Maintained by the Job Application Counter Flow (after insert/delete on Job_Application__c). Cannot use native Roll-Up Summary on a Lookup relationship.</description>
+    <externalId>false</externalId>
+    <label>Total Applications</label>
+    <precision>4</precision>
+    <required>false</required>
+    <scale>0</scale>
+    <trackHistory>false</trackHistory>
+    <trackTrending>false</trackTrending>
+    <type>Number</type>
+    <unique>false</unique>
+</CustomField>

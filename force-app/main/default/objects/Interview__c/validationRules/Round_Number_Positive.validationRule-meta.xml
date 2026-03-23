@@ -1,0 +1,12 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<ValidationRule xmlns="http://soap.sforce.com/2006/04/metadata">
+    <fullName>Round_Number_Positive</fullName>
+    <active>true</active>
+    <description>Ensures Round Number is a positive integer when entered.</description>
+    <errorConditionFormula>AND(
+  NOT(ISBLANK(Round_Number__c)),
+  Round_Number__c &lt; 1
+)</errorConditionFormula>
+    <errorDisplayField>Round_Number__c</errorDisplayField>
+    <errorMessage>Round Number must be 1 or greater.</errorMessage>
+</ValidationRule>

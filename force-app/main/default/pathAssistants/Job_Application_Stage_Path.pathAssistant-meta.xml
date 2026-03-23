@@ -1,0 +1,92 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<PathAssistant xmlns="http://soap.sforce.com/2006/04/metadata">
+    <active>true</active>
+    <entityName>Job_Application__c</entityName>
+    <fieldName>Stage__c</fieldName>
+    <masterLabel>Job Application Stage Path</masterLabel>
+    <pathAssistantSteps>
+        <fieldNames>Offer_Details__c</fieldNames>
+        <fieldNames>Applied_Date__c</fieldNames>
+        <fieldNames>Notes__c</fieldNames>
+        <info>&lt;p&gt;Send a formal written acceptance. Set your start date confirmation. Withdraw all other active applications professionally — keep every door open.&lt;/p&gt;</info>
+        <picklistValueName>Accepted</picklistValueName>
+    </pathAssistantSteps>
+    <pathAssistantSteps>
+        <fieldNames>Applied_Date__c</fieldNames>
+        <fieldNames>Application_Source__c</fieldNames>
+        <fieldNames>Follow_Up_Date__c</fieldNames>
+        <info>&lt;p&gt;Set your follow-up date to 7 days from today. Save the job posting URL immediately — postings get taken down after hiring closes.&lt;/p&gt;</info>
+        <picklistValueName>Applied</picklistValueName>
+    </pathAssistantSteps>
+    <pathAssistantSteps>
+        <fieldNames>Notes__c</fieldNames>
+        <fieldNames>Follow_Up_Date__c</fieldNames>
+        <info>&lt;p&gt;Prepare your salary expectation with a specific number, not a range. Research the team structure and prepare questions about growth path and team culture.&lt;/p&gt;</info>
+        <picklistValueName>Final Round</picklistValueName>
+    </pathAssistantSteps>
+    <pathAssistantSteps>
+        <fieldNames>Follow_Up_Date__c</fieldNames>
+        <fieldNames>Application_Source__c</fieldNames>
+        <info>&lt;p&gt;Send one final follow-up email politely referencing your application. If no response after that, close this record. Note the source — some portals have lower response rates than others.&lt;/p&gt;</info>
+        <picklistValueName>Ghosted</picklistValueName>
+    </pathAssistantSteps>
+    <pathAssistantSteps>
+        <fieldNames>Salary_Max__c</fieldNames>
+        <fieldNames>Offer_Details__c</fieldNames>
+        <fieldNames>Notes__c</fieldNames>
+        <info>&lt;p&gt;Lead with a specific counter number backed by market data. Negotiate base salary first, then equity and joining bonus. Always negotiate — 9 out of 10 offers have room to move.&lt;/p&gt;</info>
+        <picklistValueName>Negotiating</picklistValueName>
+    </pathAssistantSteps>
+    <pathAssistantSteps>
+        <fieldNames>Salary_Min__c</fieldNames>
+        <fieldNames>Salary_Max__c</fieldNames>
+        <fieldNames>Offer_Details__c</fieldNames>
+        <info>&lt;p&gt;Never accept on the spot. Ask for the offer in writing and request 48-72 hours to review. Compare total compensation — base, bonus, equity, and benefits — not just salary.&lt;/p&gt;</info>
+        <picklistValueName>Offer Received</picklistValueName>
+    </pathAssistantSteps>
+    <pathAssistantSteps>
+        <fieldNames>Notes__c</fieldNames>
+        <fieldNames>Follow_Up_Date__c</fieldNames>
+        <info>&lt;p&gt;Bring printed copies of your resume. Send individual thank-you emails to each interviewer. Log detailed feedback in the Interview Feedback record within 1 hour of finishing.&lt;/p&gt;</info>
+        <picklistValueName>On-Site Interview</picklistValueName>
+    </pathAssistantSteps>
+    <pathAssistantSteps>
+        <fieldNames>Notes__c</fieldNames>
+        <fieldNames>Follow_Up_Date__c</fieldNames>
+        <info>&lt;p&gt;Send a thank-you email within 24 hours. Log the interview record immediately after the call while details are fresh. Note every question asked for future prep.&lt;/p&gt;</info>
+        <picklistValueName>Phone Interview</picklistValueName>
+    </pathAssistantSteps>
+    <pathAssistantSteps>
+        <fieldNames>Rejection_Reason__c</fieldNames>
+        <fieldNames>Notes__c</fieldNames>
+        <info>&lt;p&gt;Send a polite reply thanking them and asking to stay in touch. Log the rejection reason honestly. Review what stage you reached and whether interview feedback reveals a pattern.&lt;/p&gt;</info>
+        <picklistValueName>Rejected</picklistValueName>
+    </pathAssistantSteps>
+    <pathAssistantSteps>
+        <fieldNames>Follow_Up_Date__c</fieldNames>
+        <fieldNames>Sub_Status__c</fieldNames>
+        <fieldNames>Notes__c</fieldNames>
+        <picklistValueName>Screening</picklistValueName>
+    </pathAssistantSteps>
+    <pathAssistantSteps>
+        <fieldNames>Notes__c</fieldNames>
+        <fieldNames>Follow_Up_Date__c</fieldNames>
+        <info>&lt;p&gt;Review the job description keywords and match them to your answers. Practice on HackerRank or LeetCode for coding rounds. Prepare 2 system design examples from your experience.&lt;/p&gt;</info>
+        <picklistValueName>Technical Interview</picklistValueName>
+    </pathAssistantSteps>
+    <pathAssistantSteps>
+        <fieldNames>Job_URL__c</fieldNames>
+        <fieldNames>Priority__c</fieldNames>
+        <fieldNames>Fit_Score__c</fieldNames>
+        <info>&lt;p&gt;Research the company thoroughly before applying. Check Glassdoor rating, read recent news, and verify the role matches your target. Only move to Applied once you have tailored your resume.&lt;/p&gt;</info>
+        <picklistValueName>Wishlist</picklistValueName>
+    </pathAssistantSteps>
+    <pathAssistantSteps>
+        <fieldNames>Notes__c</fieldNames>
+        <fieldNames>Applied_Date__c</fieldNames>
+        <fieldNames>Follow_Up_Date__c</fieldNames>
+        <info>&lt;p&gt;Send a short professional withdrawal note. Keep the recruiter contact warm — circumstances change. Log your reason for withdrawing for self-reflection.&lt;/p&gt;</info>
+        <picklistValueName>Withdrawn</picklistValueName>
+    </pathAssistantSteps>
+    <recordTypeName>__MASTER__</recordTypeName>
+</PathAssistant>

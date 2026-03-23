@@ -1,0 +1,9 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<ValidationRule xmlns="http://soap.sforce.com/2006/04/metadata">
+    <fullName>Version_Label_Required</fullName>
+    <active>true</active>
+    <description>Ensures every document has a descriptive version label before saving.</description>
+    <errorConditionFormula>ISBLANK(Version_Label__c)</errorConditionFormula>
+    <errorDisplayField>Version_Label__c</errorDisplayField>
+    <errorMessage>Version Label is required. Enter a descriptive name such as &quot;v2.0 — Backend Focus&quot;.</errorMessage>
+</ValidationRule>

@@ -1,0 +1,17 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<ValidationRule xmlns="http://soap.sforce.com/2006/04/metadata">
+    <fullName>No_Stage_Change_From_Terminal</fullName>
+    <active>true</active>
+    <description>Prevents changing the Stage from any terminal value (Accepted, Rejected, Withdrawn, Ghosted) to any other stage. Terminal stages are final.</description>
+    <errorConditionFormula>AND(
+  ISCHANGED(Stage__c),
+  OR(
+    ISPICKVAL(PRIORVALUE(Stage__c), &quot;Accepted&quot;),
+    ISPICKVAL(PRIORVALUE(Stage__c), &quot;Rejected&quot;),
+    ISPICKVAL(PRIORVALUE(Stage__c), &quot;Withdrawn&quot;),
+    ISPICKVAL(PRIORVALUE(Stage__c), &quot;Ghosted&quot;)
+  )
+)</errorConditionFormula>
+    <errorDisplayField>Stage__c</errorDisplayField>
+    <errorMessage>Stage cannot be changed from a terminal status (Accepted, Rejected, Withdrawn, Ghosted). These stages are final.</errorMessage>
+</ValidationRule>
